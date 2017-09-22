@@ -6,4 +6,4 @@ GH/Harvest Integration: https://www.getharvest.com/blog/2015/07/introducing-harv
 
 How to create a ticket template: https://help.github.com/articles/creating-an-issue-template-for-your-repository/
 
-Ticket template example:
+Ticket template example: https://github.com/rosalynhart/ticketpresentation/wiki/Ticket-Template-Example
